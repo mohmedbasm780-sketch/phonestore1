@@ -1,0 +1,148 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 14px 40px;
+  background: #f3f5fa;
+  color: #252525;
+  font-family: Tahoma, Arial, sans-serif;
+  line-height: 1.9;
+}
+
+.container {
+  width: min(100%, 760px);
+  margin: auto;
+}
+
+.intro,
+.navigation,
+.phone-card {
+  background: #fff;
+  border-radius: 22px;
+  box-shadow: 0 5px 18px rgba(20, 45, 75, .07);
+}
+
+.intro {
+  padding: 28px 24px;
+  margin-bottom: 22px;
+}
+
+h1 {
+  margin: 0 0 12px;
+  color: #173f61;
+  font-size: clamp(27px, 5.5vw, 36px);
+  text-align: center;
+}
+
+.intro p {
+  margin: 0;
+  text-align: center;
+  color: #555;
+  font-size: 20px;
+}
+
+.navigation {
+  padding: 24px 16px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.navigation a {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  background: #1769bd;
+  padding: 13px 23px;
+  border-radius: 12px;
+  font-size: 19px;
+  font-weight: bold;
+  transition: .2s;
+}
+
+.navigation a:hover {
+  background: #104f91;
+  transform: translateY(-2px);
+}
+
+.products {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+
+.phone-card {
+  padding: 22px;
+  border: 1px solid #e5e8ee;
+}
+
+.phone-card img {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: contain;
+  background: #f6f8fb;
+  border-radius: 15px;
+  padding: 12px;
+}
+
+.phone-card h2 {
+  text-align: center;
+  color: #173f61;
+  font-size: 29px;
+  margin: 18px 0 12px;
+}
+
+.specs {
+  margin: 0;
+  font-size: 20px;
+  color: #333;
+  line-height: 2;
+}
+
+.price {
+  margin-top: 20px;
+  padding: 16px 14px;
+  text-align: center;
+  color: #14733b;
+  background: #e4f6eb;
+  border-radius: 13px;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.note {
+  text-align: center;
+  color: #555;
+  font-size: 16px;
+  margin: 24px 5px 0;
+}
+
+footer {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+  margin-top: 25px;
+}
+
+footer a {
+  color: #1769bd;
+}
+
+@media (min-width: 650px) {
+  .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .phone-card img {
+    height: 280px;
+  }
+
+  .specs {
+    font-size: 18px;
+  }
+}
